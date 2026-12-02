@@ -1,7 +1,7 @@
 const suspects = [
 
 {
-name:"Ornella", 
+name:"Fabiola", 
 photo:"fotos/foto1.jpeg"
 },
 
@@ -70,7 +70,7 @@ eliminate:"Julian"
 {
 question:"Tengo ciudades sin casas, rios sin agua, bosques sin arboles. Quien soy? -1p-",
 answer:"mapa",
-eliminate:"Ornella"
+eliminate:"Rodrigo"
 }
 
 ];
