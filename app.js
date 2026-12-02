@@ -1,47 +1,47 @@
 const suspects = [
 
 {
-name:"Ana",
+name:"Ornella", 
 photo:"fotos/foto1.jpeg"
 },
 
 {
-name:"Carlos",
+name:"Cintia",
 photo:"fotos/foto2.jpeg"
 },
 
 {
-name:"Lucía",
+name:"Rodrigo",
 photo:"fotos/foto3.jpeg"
 },
 
 {
-name:"Martín",
+name:"Martina",
 photo:"fotos/foto4.jpeg"
 },
 
 {
-name:"Julia",
+name:"Agustina",
 photo:"fotos/foto5.jpeg"
 },
 
 {
-name:"Diego",
+name:"Santiago",
 photo:"fotos/foto6.jpeg"
 },
 
 {
-name:"Paula", 
+name:"Mariana", 
 photo:"fotos/foto7.jpeg"
 },
 
 {
-name:"Mario",
+name:"Tomas",
 photo:"fotos/foto8.jpeg"
 },
 
 {
-name:"Sofía",
+name:"Julian",
 photo:"fotos/foto9.jpeg"
 }
 
@@ -50,27 +50,27 @@ photo:"fotos/foto9.jpeg"
 const rounds = [
 
 {
-question:"Cuanto más seca, más moja",
-answer:"toalla",
-eliminate:"Carlos"
+question:"No muerde ni ladra, pero tiene dientes y la casa guarda. Quien soy? -1p-",
+answer:"llave",
+eliminate:"Cintia"
 },
 
 {
-question:"Tengo ciudades pero no casas, agua pero no peces",
+question:"Redonda y chiquita, tiene cara pero no cuerpo. Que es? -1p-",
+answer:"moneda",
+eliminate:"Mariana"
+},
+
+{
+question:"Si lo tenes, queres compartirlo. Si lo compartis, ya no lo tenes. Que es? -1p-",
+answer:"Secreto",
+eliminate:"Julian"
+},
+
+{
+question:"Tengo ciudades sin casas, rios sin agua, bosques sin arboles. Quien soy? -1p-",
 answer:"mapa",
-eliminate:"Julia"
-},
-
-{
-question:"Oro parece, plata no es",
-answer:"platano",
-eliminate:"Paula"
-},
-
-{
-question:"Blanca por dentro, verde por fuera",
-answer:"pera",
-eliminate:"Mario"
+eliminate:"Ornella"
 }
 
 ];
