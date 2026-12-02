@@ -12,17 +12,17 @@ photo:"fotos/foto2.jpg"
 
 {
 name:"Lucía",
-photo:"fotos/foto3.jpg"
+photo:"fotos/foto3.jpeg"
 },
 
 {
 name:"Martín",
-photo:"fotos/foto4.jpg"
+photo:"fotos/foto4.jpeg"
 },
 
 {
 name:"Julia",
-photo:"fotos/foto5.jpg"
+photo:"fotos/foto5.jpeg"
 },
 
 {
