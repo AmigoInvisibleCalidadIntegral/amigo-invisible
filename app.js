@@ -27,7 +27,7 @@ photo:"fotos/foto5.jpg"
 
 {
 name:"Diego",
-photo:"fotos/foto6.jpg"
+photo:"fotos/foto6.heic"
 },
 
 {
@@ -37,12 +37,12 @@ photo:"fotos/foto7.jpg"
 
 {
 name:"Mario",
-photo:"fotos/foto8.jpg"
+photo:"fotos/foto8.heic"
 },
 
 {
 name:"Sofía",
-photo:"fotos/foto9.jpg"
+photo:"fotos/foto9.heic"
 }
 
 ];
