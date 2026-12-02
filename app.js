@@ -2,12 +2,12 @@ const suspects = [
 
 {
 name:"Ana",
-photo:"fotos/foto1.jpg"
+photo:"fotos/foto1.jpeg"
 },
 
 {
 name:"Carlos",
-photo:"fotos/foto2.jpg"
+photo:"fotos/foto2.jpeg"
 },
 
 {
@@ -27,22 +27,22 @@ photo:"fotos/foto5.jpeg"
 
 {
 name:"Diego",
-photo:"fotos/foto6.heic"
+photo:"fotos/foto6.jpeg"
 },
 
 {
-name:"Paula",
-photo:"fotos/foto7.jpg"
+name:"Paula", 
+photo:"fotos/foto7.jpeg"
 },
 
 {
 name:"Mario",
-photo:"fotos/foto8.heic"
+photo:"fotos/foto8.jpeg"
 },
 
 {
 name:"Sofía",
-photo:"fotos/foto9.heic"
+photo:"fotos/foto9.jpeg"
 }
 
 ];
